@@ -1,4 +1,5 @@
 Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
+
 * bf: ZENKO-644 auto apply EODM for lifecycle acct
 * ZENKO-748: remove redundant get obj req
 * Merge branch 'bugfix/ZENKO-763-objectTagsAreNotReplicated' into q/8.0
