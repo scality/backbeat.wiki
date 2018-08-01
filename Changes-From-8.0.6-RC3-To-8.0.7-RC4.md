@@ -1,5 +1,7 @@
 Link to container image of [backbeat](https://hub.docker.com/r/zenko/backbeat/).
 
+* bugfix: use nodejs 8 for tests
+* bugfix: ZENKO-896 add missing dependency
 * chore: bump arsenal to latest
 * bf: ZENKO-644 auto apply EODM for lifecycle acct
 * ZENKO-748: remove redundant get obj req
