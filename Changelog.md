@@ -1,5 +1,6 @@
 # CHANGELOG
 [Changes-From-8.2.3-To-8.2.4.md](https://github.com/scality/backbeat/wiki/Changes-From-8.2.3-To-8.2.4.md)
+
 [Changes-From-8.2.2-To-8.2.3.md](https://github.com/scality/backbeat/wiki/Changes-From-8.2.2-To-8.2.3.md)
 [Changes-From-8.2.1-To-8.2.2.md](https://github.com/scality/backbeat/wiki/Changes-From-8.2.1-To-8.2.2.md)
 [Changes-From-8.2.1-To-8.2.0.md](https://github.com/scality/backbeat/wiki/Changes-From-8.2.1-To-8.2.0.md)
